@@ -8,7 +8,7 @@ This work is open-sourced so the public, policymakers, and developers can read, 
 ---
 
 ## Read the Book
-* [Full Manuscript (Markdown)]([The Algorithmic Cure_ Reimagining American Healthcare with AI.md])
+* [Full Manuscript (Markdown)](The Algorithmic Cure_ Reimagining American Healthcare with AI.md)
 
 ---
 
