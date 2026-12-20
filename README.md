@@ -9,11 +9,6 @@ This work is open-sourced so the public, policymakers, and developers can read, 
 
 ## Read the Book
 * [Full Manuscript (Markdown)]([The Algorithmic Cure_ Reimagining American Healthcare with AI.md])
-* [Download Full Book (PDF)]([book-filename.pdf])
-
-*(Note: If you uploaded individual chapter files instead of one master file, replace the links above with a list of your chapters like this:)*
-* [Introductory Note](00-intro.md)
-* [Chapter 1](01-chapter-one.md)
 
 ---
 
