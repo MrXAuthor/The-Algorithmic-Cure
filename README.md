@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="ybG4D0D4toAdYNJ4VaC9ELGtokJVH9jZJrbeu8wy1OU" />
+
 # The Algorithmic Cure
 **By Mr. X**
 
